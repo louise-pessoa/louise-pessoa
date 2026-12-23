@@ -21,7 +21,14 @@
   Startup focused on **intellectual property management** for teams.  
   **Tech:** TypeScript · React · Vite · Node.js · Express · Prisma · PostgreSQL · Vercel · GitHub Actions · ESLint
 
+## Programs
+- **Embaixadores Estudantis Google 2026** (Aug – Dec 2026): first cycle of the Google Student Ambassadors program in Brazil
+
 ## Featured Projects
+- <a href="https://github.com/marilializ/match-musical">SYNC (2026.2)</a>: Swipe-style matching app connecting **musicians and music groups**, built for the **Database Modeling and Design** course.  
+  Back end in **Java with JDBC and MySQL**, using only explicit SQL (views, functions, procedures and triggers), with a **Swing** desktop interface and a responsive web interface.
+- <a href="https://github.com/marilializ/Projeto_TeoriadaComputacao">Shortest Paths: Dijkstra × Bellman-Ford (2026.2)</a>: Reproducible benchmark for the **Theory of Computation** course, comparing **Dijkstra (with heap) and Bellman-Ford** implemented in **Python and C11** on the same graphs, measuring time and peak memory.
+- <a href="https://github.com/marilializ/Projeto---Redes">Reliable Transport Protocol (2026.2)</a>: Client-server application in **Python with sockets** for the **Communication Infrastructure** (computer networks) course, with a custom application-layer protocol: handshake, checksum, ACK/NAK, **Go-Back-N and Selective Repeat**, encrypted payloads and simulated packet loss and corruption.
 - <a href="https://github.com/louise-pessoa/EstuarIA">EstuarIA (2026)</a>: MVP of an **Urban Intelligence Platform** for Recife Island, developed in the **CESAR School × Recife City Hall Summer Job 2026**.  
   Integrates heterogeneous data from city agencies, with a focus on **climate management**, using sensors and AI to simulate scenarios and support decisions.  
   Built with **TypeScript and Lovable**, using open public datasets and **Claude Code**, after a discovery phase with interviews (COP, EMPREL) and Lean Inception.
@@ -63,7 +70,6 @@
 - Portuguese-BR (Native)
 
 ## Currently working on
-- Embaixadores Estudantis Google 2026: Google program in Brazil, from August to December of 2026
 - The SWITAB Project (Supporting Women In Technology Across Borders): acting as Leader of Project Management and Mentor
 - Creating a Startup focused on Intellectual Property management
 
